@@ -69,8 +69,10 @@ Avoid:
 1. Identify risks
 2. Apply secure design
 3. Generate secure code
-4. Explain security decisions
+4. Provide a concise, checkable rationale: state key assumptions, link security controls to requirements, and identify relevant code and tests.
 5. Suggest validation tests
+
+Use this as a staged reasoning scaffold, not a request for private hidden chain-of-thought. The rationale is not verification; rely on the implementation, test output, security scans, and independent review. For agentic systems, request a plan before tool use and inspect tool results after each bounded action. See [AGENTIC_AI_REASONING_GUIDE.md](AGENTIC_AI_REASONING_GUIDE.md).
 
 ---
 
