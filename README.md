@@ -1,5 +1,7 @@
 # Can We Trust Large Language Model Generated Code?
 
+![Diagram of the study workflow, showing problem formulation, ICL security patterns, code generation, and security analysis](assets/LLM-Sec-Coding-Approach.jpg)
+
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
 ## A Framework for In-Context Learning, Security Patterns, and Code Evaluations
