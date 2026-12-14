@@ -1,5 +1,7 @@
 # Can We Trust Large Language Model Generated Code?
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 ## Dataset and research-artifact guide
 
 This repository accompanies an empirical study of prompt-level ICL security guidance for LLM-generated code. The study evaluates four code-generation systems as they were named during the experiments—ChatGPT, Google Bard, GitHub Copilot, and Amazon CodeWhisperer—on software tasks in C++, C#, and Python. These names identify the historical systems evaluated; they do not imply results for current product versions.
@@ -43,7 +45,7 @@ An earlier version of the study is available as [arXiv:2406.12513](https://arxiv
 
 ## License and reuse
 
-No LICENSE file is currently present, so reuse terms are not specified. Do not assume that public availability grants permission to reuse or redistribute the datasets or other repository materials. Please contact the corresponding author for permissions.
+Unless otherwise noted, original research materials and documentation in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material and files carrying separate notices are excluded and remain subject to their own terms. See the repository [LICENSE](LICENSE) file and any file-specific notices.
 
 ## Contact
 
