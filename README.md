@@ -1,5 +1,7 @@
 # Can We Trust Large Language Model Generated Code?
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+
 ## A Framework for In-Context Learning, Security Patterns, and Code Evaluations
 
 This repository provides research materials for an empirical study of whether prompt-level, In-Context Learning (ICL) security guidance affects the security of LLM-generated code. The approach uses structured security patterns at generation time; it does not retrain the underlying models.
@@ -39,7 +41,7 @@ For work based on the preprint, cite the arXiv record. Use the final journal cit
 
 ## License and reuse
 
-No LICENSE file is currently present, so this repository does not yet specify reuse terms. The former CC BY 4.0 badge has been removed until the license and its scope are confirmed. Please contact the corresponding author before reusing or redistributing repository materials.
+Unless otherwise noted, original research materials and documentation in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material and files carrying separate notices are excluded and remain subject to their own terms. See the [LICENSE](LICENSE) file and any file-specific notices.
 
 ## Contact
 
