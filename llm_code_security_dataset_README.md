@@ -13,7 +13,7 @@ The study combines SAST, manual security review, code-smell analysis, and a Code
 | [ICL-CoT-secpattern-dataset](ICL-CoT-secpattern-dataset/) | Programming-problem and ICL security-pattern CSV files |
 | [LLM-Input Templates](LLM-Input%20Templates/) | Prompt and security-pattern templates in Markdown, HTML, and JSON |
 | [ICL-template-Devops](ICL-template-Devops/) | DevSecOps-oriented template examples |
-| [Vulnreabilties](Vulnreabilties/) | Vulnerability examples grouped by evaluated system; this is the existing directory spelling |
+| [Vulnerability examples](Vulnreabilties/) | Vulnerability examples grouped by evaluated system; this is the existing directory spelling |
 | [Copilot archive](Coding-copilots-Codex%20-Whisperer.zip) | Archived coding-copilot artifacts |
 | [Prompt-driven generator archive](LLM%20Code%20Generators-ChatGTP,%20Gemini.zip) | Archived prompt-driven generator artifacts |
 | [Analysis notebook](example_notebook_dataset_analysis.ipynb) | Exploratory notebook example |
