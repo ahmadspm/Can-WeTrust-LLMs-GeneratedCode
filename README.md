@@ -4,6 +4,9 @@
 
 ## A Framework for In-Context Learning, Security Patterns, and Code Evaluations
 
+[LLM-Sec-Coding-Approach-final.pdf](https://github.com/user-attachments/files/36309979/LLM-Sec-Coding-Approach-final.pdf)
+
+
 This repository provides research materials for an empirical study of whether prompt-level, In-Context Learning (ICL) security guidance affects the security of LLM-generated code. The approach uses structured security patterns at generation time; it does not retrain the underlying models.
 
 The study compares four code-generation systems as they were evaluated: ChatGPT, Google Bard, GitHub Copilot, and Amazon CodeWhisperer. It examines tasks in C++, C#, and Python, spanning data-structure and algorithm problems, MVC programming, and REST/API development. Product names and versions refer to the study period and should not be interpreted as current product versions.
