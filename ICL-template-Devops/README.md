@@ -1,7 +1,7 @@
 # DevOps and secure DevOps templates for AI-assisted coding
 <img width="862" height="318" alt="image" src="https://github.com/user-attachments/assets/4ab235fb-a0eb-4896-b083-4f4701c384bd" />
 
-This folder contains reusable prompt templates and workflow documentation for integrating AI-generated code into software development and DevSecOps practices. The newer workflow documents cover agentic coding systems that can use tools or perform multi-step tasks, and rapid natural-language-driven coding commonly called vibe coding.
+This folder contains reusable prompt templates and workflow documentation for integrating AI-generated code leveraging ICL into software development and DevSecOps practices. The newer workflow documents cover agentic coding systems that can use tools or perform multi-step tasks, and rapid natural-language-driven coding commonly called vibe coding.
 
 These templates are starting points. Tailor them to the system, data, threat model, and risk of each project. Enforce permissions, security checks, and release approvals through platform configuration and CI/CD policy; prompt wording alone is not an access-control mechanism.
 
