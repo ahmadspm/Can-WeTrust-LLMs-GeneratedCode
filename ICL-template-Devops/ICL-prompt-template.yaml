@@ -74,10 +74,23 @@ generation_instruction:
     - apply secure-by-design principles
     - ensure compatibility with language/framework/environment
 
+reasoning_guidance:
+  approach: "Use a staged plan-act-observe-verify scaffold for agentic coding tasks."
+  request:
+    - concise_task_decomposition
+    - assumptions_and_unknowns
+    - assets_threats_and_control_mapping
+    - proposed_tools_actions_and_scope
+    - verification_plan
+    - evidence_and_unresolved_risks
+  do_not_request_private_hidden_chain_of_thought: true
+  verification_note: "A rationale is not evidence; use actual tool results, independent tests, security scans, and human review."
+
 required_output:
   - security_analysis
   - secure_implementation
   - security_explanation
+  - concise_reasoning_summary
   - validation_checklist
   - suggested_security_tests
 
