@@ -70,7 +70,16 @@ The controls below are planning prompts. Enforce tool permissions, isolation, CI
 **Required security and privacy constraints:**  
 [Authentication/authorization, input validation, data handling, logging, cryptography, regulatory or internal requirements.]
 
-## 4. Agent-assisted change workflow
+## 4. CoT-inspired reasoning protocol
+
+Use the staged plan–act–observe–verify method in the [reasoning guide](AGENTIC_AI_REASONING_GUIDE.md). Request a concise, reviewable rationale, assumptions, threat summary, proposed tool actions, and verification plan. Do not ask for private hidden chain-of-thought or treat a reasoning summary as security evidence.
+
+Review and approve the plan before write-capable work. After each bounded action, inspect actual tool output and changed files. Run tests and security checks independently in CI. Route out-of-scope, external, destructive, release, deployment, or permission-changing actions through the human approval controls defined above.
+
+**Project-specific reasoning and approval protocol:**  
+[Specify plan-only mode, approval owner, checkpoints, and stop conditions.]
+
+## 5. Agent-assisted change workflow
 
 ### A. Intake and planning
 
@@ -119,7 +128,7 @@ Run checks in CI or another controlled environment independent of the agent’s 
 **Reviewer / decision / date:**  
 [Record.]
 
-## 5. Release decision
+## 6. Release decision
 
 | Gate | Result | Evidence or exception |
 | --- | --- | --- |
@@ -134,7 +143,7 @@ Run checks in CI or another controlled environment independent of the agent’s 
 **Decision owner and date:** [Name; date]  
 **Open risks and follow-up actions:** [Owner; due date; action]
 
-## 6. Session evidence
+## 7. Session evidence
 
 Record enough information to reproduce and audit the change while redacting secrets and sensitive personal data.
 
@@ -146,7 +155,7 @@ Record enough information to reproduce and audit the change while redacting secr
 - Human approvals and exceptions: [Links]
 - Known limitations and follow-up: [Details]
 
-## 7. References
+## 8. References
 
 - [NIST SP 800-218: Secure Software Development Framework](https://csrc.nist.gov/pubs/sp/800/218/final)
 - [NIST SP 800-218A: Secure Software Development Practices for Generative AI and Dual-Use Foundation Models](https://csrc.nist.gov/pubs/sp/800/218/a/final)
