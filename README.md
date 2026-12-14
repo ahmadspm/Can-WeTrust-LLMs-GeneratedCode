@@ -1,133 +1,48 @@
-<p align="left">
+# Can We Trust Large Language Model Generated Code?
 
-<!-- CC-BY License -->
-<a href="https://creativecommons.org/licenses/by/4.0/">
-<img src="https://img.shields.io/badge/License-CC--BY%204.0-green.svg" alt="CC BY 4.0">
-</a>
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
-<!-- Dataset Access Badge -->
-<a href="#datasets">
-<img src="https://img.shields.io/badge/Dataset%20Use-Open%20Research%20Access-orange.svg" alt="Dataset Access">
-</a>
+## A Framework for In-Context Learning, Security Patterns, and Code Evaluations
 
-<!-- Dataset Citation Badge -->
-<a href="#citation">
-<img src="https://img.shields.io/badge/Dataset-Cite%20Before%20Use-critical.svg" alt="Dataset Citation">
-</a>
+This repository provides research materials for an empirical study of whether prompt-level, In-Context Learning (ICL) security guidance affects the security of LLM-generated code. The approach uses structured security patterns at generation time; it does not retrain the underlying models.
 
-<!-- ArXiv Badge -->
-<a href="https://arxiv.org/abs/2406.12513">
-<img src="https://img.shields.io/badge/arXiv-2406.12513-b31b1b.svg" alt="arXiv">
-</a>
+The study compares four code-generation systems as they were evaluated: ChatGPT, Google Bard, GitHub Copilot, and Amazon CodeWhisperer. It examines tasks in C++, C#, and Python, spanning data-structure and algorithm problems, MVC programming, and REST/API development. Product names and versions refer to the study period and should not be interpreted as current product versions.
 
-<!-- Security Evaluation Badge -->
-<a href="#security-evaluations">
-<img src="https://img.shields.io/badge/SAST-Security%20Audited-critical.svg" alt="Security Testing">
-</a>
+## Study and evaluation
 
-<!-- ICL Patterns Badge -->
-<a href="#icl-patterns">
-<img src="https://img.shields.io/badge/ICL%20Patterns-Supported-blueviolet.svg" alt="ICL Support">
-</a>
+Generated outputs were assessed using Static Application Security Testing (SAST), manual security review, code-smell analysis, and the study's Code Security Risk Measure (CSRM). The empirical results are task- and system-dependent: security guidance reduced some detected vulnerabilities, but improvements were not uniform and vulnerabilities remained.
 
-<!-- CL Security Pattern Template Badge -->
-<a href="https://github.com/ahmadspm/Can-WeTrust-LLMs-GeneratedCode/blob/main/LLM-Input%20Templates/CL_Security_Pattern_Template.md">
-<img src="https://img.shields.io/badge/ICL%20Security%20Pattern-CL_Template-blue.svg" alt="CL Security Pattern Template">
-</a>
+The results are not evidence that generated code is safe to deploy. All generated code should be independently reviewed and tested in its intended context.
 
-</p>
+## Repository contents
 
+| Location | Contents |
+| --- | --- |
+| [ICL-CoT-secpattern-dataset](ICL-CoT-secpattern-dataset/) | Programming tasks, ICL security-pattern datasets, and prompt-related CSV files |
+| [LLM-Input Templates](LLM-Input%20Templates/) | Reusable prompt and security-pattern templates in Markdown, HTML, and JSON |
+| [ICL-template-Devops](ICL-template-Devops/) | ICL prompts, agentic-AI DevOps guidance, and secure vibe-coding workflow templates |
+| [Vulnerability examples](Vulnreabilties/) | Vulnerability examples grouped by code-generation system; the directory name is retained as it currently exists to avoid breaking links |
+| [Coding-copilot archive](Coding-copilots-Codex%20-Whisperer.zip) | Archived coding-copilot artifacts |
+| [Prompt-driven generator archive](LLM%20Code%20Generators-ChatGTP,%20Gemini.zip) | Archived prompt-driven generator artifacts |
+| [Example analysis notebook](example_notebook_dataset_analysis.ipynb) | Exploratory analysis example; it is not a turnkey pipeline for every artifact |
+| [Dataset README](llm_code_security_dataset_README.md) | Dataset scope, available materials, and field notes |
 
-# Citation Note
-If you use this repository, experiment datasets, security metrics, ICL patterns, or evaluation results, please cite:
+The repository contains files in CSV, XLSX, ZIP, and notebook formats. Schemas differ across files; consult each file's header and its accompanying documentation rather than assuming a single normalized dataset schema.
 
-Mohsin, A., Janicke, H., Wood, A., Sarker, I.H., Maglaras, L., & Janjua, N. (2026). Can We Trust LLM-Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations.
-<img width="1314" height="376" alt="image" src="https://github.com/user-attachments/assets/80569af9-e069-4bf4-97a7-47431bd01183" />
+## Interpreting the results
 
+The study reports task-level variation, including cases with vulnerability reductions, no change, and increases. This README does not provide one aggregate reduction percentage per system because the current repository summary does not document the aggregation method, baseline counts, or a reproducible calculation for those percentages. Use the paper and linked data for task-specific results; report aggregate values only with their formula and supporting counts.
 
-<p align="left"> <!-- DOI Badge (placeholder, replace once issued) -->
+## Citation and manuscript status
 
-  # Overview
-This repository accompanies the research study on the security, reliability, and trustworthiness of code generated by Large Language Models (LLMs) such as ChatGPT, Google Bard, GitHub Copilot, and Amazon CodeWhisperer. The research demonstrates that while LLMs accelerate development, they also introduce critical software vulnerabilities, supply-chain risks, code smells, and insecure design patterns unless guided through secure-by-design knowledge and In-Context Learning (ICL) security patterns.
+The current manuscript is titled “Can We Trust Large Language Model Generated Code? A Framework for In-Context Learning, Security Patterns, and Code Evaluations” and is being prepared for submission to *Empirical Software Engineering* (Springer). An earlier version is available as [arXiv:2406.12513](https://arxiv.org/abs/2406.12513).
 
-# Research Objectives
+For work based on the preprint, cite the arXiv record. Use the final journal citation only after publication; the manuscript's draft year should not be presented as a publication year.
 
-- Evaluate security defects in LLM-generated source code
-- Compare prompt-based generators (ChatGPT, Bard) vs coding copilots (Copilot, Whisperer)
-- Apply ICL security patterns (zero-shot, one-shot, few-shot) for behavioral security learning
-- Detect and quantify vulnerabilities using Static Application Security Testing (SAST)
-- Introduce the Code Security Risk Measure (CSRM) to measure LLM code risk
+## License and reuse
 
-# Key Contributions
+Unless otherwise noted, original research materials and documentation in this repository are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material and files carrying separate notices are excluded and remain subject to their own terms. See the [LICENSE](LICENSE) file and any file-specific notices.
 
-| Contribution                   | Description                                                              |
-| ------------------------------ | ------------------------------------------------------------------------ |
-| **ICL Security Patterns**      | Structured secure learning inputs improve code safety without retraining |
-| **Dual LLM Class Evaluation**  | Prompt-Driven Generators vs Coding Co-pilots security behavior analysis  |
-| **Multi-Language Testing**     | C++, C#, Python problem sets across DS & Algos, MVC, RESTful API         |
-| **Two-Stage Security Testing** | SAST + manual smell analysis for deeper vulnerability discovery          |
-| **Risk Metric (CSRM)**         | Quantifies security impact using CWEs, smells, and LOC                   |
+## Contact
 
-# Experimental Setup
-
-4 LLM coding systems tested,  ChatGPT (PDCG), Google Bard (PDCG), GitHub Copilot (CCP) and Amazon Code Whisperer (CCP)
-
-## Security Testing Tools
-
-- Snyk SAST Analyzer
-- AWS Security Scan API
-- AI-driven SAST (IDE plugin)
-- Manual Code Security Analysis (Code Smell Analysis)
-
-## ICL Security Pattern Template
-
-The ICL Security Pattern Template provides a unified, language-agnostic secure coding structure for developers using Large Language Models (LLMs) for code generation.
-It ensures that all AI-assisted code adheres to defensible security baselines and repeatable secure-by-design development practices.
-
-
-<img width="862" height="318" alt="ICL-Devops-template" src="https://github.com/user-attachments/assets/1717c0db-44c6-4867-aac1-c2ae8afe1763" />
-
-###  Purpose
-
-LLMs generate functional code but often overlook essential security controls.
-This template embeds In-Context Learning (ICL) security constraints so that any code produced by ChatGPT, Copilot, CodeWhisperer, etc. aligns with:
-
-OWASP ASVS (Application Security Verification Standard), NIST SSDF (Secure Software Development Framework, SP 800-218), Microsoft SDL – Secure Coding Guidelines
-
-OPTIONAL- CERT Secure Coding, ISO/IEC 27034 – Application Security
-
-It operates as a governed prompt contract that ensures every interaction with an LLM follows the same secure logic and threat perspective.
-
-
-## Patterns Applied
-We are applied a number of security pattrens in ICL templates (from one to few shots) using OWASP ASVS, NIST SSDF and Microsoft SDL best secure coding practices. Here are few selected mostly used. 
-- Secure I/O validation
-- Sanitization & escaping
-- Secure environment key management
-- MVC secure model binding
-- REST API authentication & rate limiting.
-
-# Vulnerability Reduction via ICL
-
-  | Model          | Reduction Rate |
-| -------------- | -------------- |
-| GitHub Copilot | **38%**        |
-| ChatGPT        | **34%**        |
-| Google Bard    | **23%**        |
-| Code Whisperer | **6%**         |
-
-## Code Smell Observations
-
-- RESTful API code had highest concentration
-
-- MVC improved most with ICL
-
-- Copilot produced lowest severe smells
-
-# Key Insights
-
-- Zero-shot LLM code is not production-safe
-- ICL patterns significantly reduce vulnerabilities, but do not eliminate them
-- Co-pilots learn security context better than prompt-only LLMs
-- Multi-example ICL (few-shot) produces best secure coding behavior
-- Developer misuse or uninformed prompting remains a top threat vector
+Ahmad Mohsin — [a.mohsin@ecu.edu.au](mailto:a.mohsin@ecu.edu.au)
