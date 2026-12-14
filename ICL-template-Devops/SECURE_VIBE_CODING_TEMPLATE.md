@@ -64,7 +64,9 @@ A prompt can guide an AI system, but it does not enforce permissions or prove th
 
 ## 4. Prompt-and-review cycle
 
-For each substantial change, record the prompt and review the agent’s answer before proceeding.
+For each substantial change, record the prompt and review the agent’s answer before proceeding. Use the [reasoning guide](AGENTIC_AI_REASONING_GUIDE.md) to request a concise, auditable plan and rationale rather than private hidden chain-of-thought.
+
+For each cycle, ask the agent to state the goal, assumptions, relevant threats, intended files/actions, security controls, and verification plan. Review the plan before authorizing changes. After execution, distinguish actual tool results and test evidence from the agent’s explanation. Pause if scope or permissions need to expand.
 
 ### Cycle [number]
 
