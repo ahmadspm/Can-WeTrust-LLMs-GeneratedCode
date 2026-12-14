@@ -19,9 +19,9 @@ The results are not evidence that generated code is safe to deploy. All generate
 | [ICL-CoT-secpattern-dataset](ICL-CoT-secpattern-dataset/) | Programming tasks, ICL security-pattern datasets, and prompt-related CSV files |
 | [LLM-Input Templates](LLM-Input%20Templates/) | Reusable prompt and security-pattern templates in Markdown, HTML, and JSON |
 | [ICL-template-Devops](ICL-template-Devops/) | DevSecOps-oriented ICL template examples |
-| [Vulnreabilties](Vulnreabilties/) | Vulnerability examples grouped by code-generation system; the directory name is retained as it currently exists to avoid breaking links |
-| [Coding-copilots-Codex -Whisperer.zip](Coding-copilots-Codex%20-Whisperer.zip) | Archived coding-copilot artifacts |
-| [LLM Code Generators-ChatGTP, Gemini.zip](LLM%20Code%20Generators-ChatGTP,%20Gemini.zip) | Archived prompt-driven generator artifacts |
+| [Vulnerability examples](Vulnreabilties/) | Vulnerability examples grouped by code-generation system; the directory name is retained as it currently exists to avoid breaking links |
+| [Coding-copilot archive](Coding-copilots-Codex%20-Whisperer.zip) | Archived coding-copilot artifacts |
+| [Prompt-driven generator archive](LLM%20Code%20Generators-ChatGTP,%20Gemini.zip) | Archived prompt-driven generator artifacts |
 | [Example analysis notebook](example_notebook_dataset_analysis.ipynb) | Exploratory analysis example; it is not a turnkey pipeline for every artifact |
 | [Dataset README](llm_code_security_dataset_README.md) | Dataset scope, available materials, and field notes |
 
